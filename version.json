@@ -1,6 +1,6 @@
 {
-  "ver": "2.0.1",
-  "note": "Split pay, PDF/Excel reports and fixes",
-  "apk": "https://raw.githubusercontent.com/ezylinksoftware-collab/mobiplus-updates/main/android/EzyLink-MobiPlus-2.0.1.apk",
-  "win": "https://raw.githubusercontent.com/ezylinksoftware-collab/mobiplus-updates/main/windows/EzyLink-MobiPlus-Setup-2.0.1.exe"
+  "ver": "2.0.2",
+  "note": "Day close print fix, 2 shop numbers, compact receipt, category order, bill summary",
+  "apk": "https://raw.githubusercontent.com/nammanagore/mobiplus-updates/main/android/EzyLink-MobiPlus-2.0.2.apk",
+  "win": "https://raw.githubusercontent.com/nammanagore/mobiplus-updates/main/windows/EzyLink-MobiPlus-Setup-2.0.2.exe"
 }
