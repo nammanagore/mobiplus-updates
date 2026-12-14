@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ta"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EzyLink Mobi+ for Windows – Download</title>
+<meta name="description" content="Download EzyLink Mobi+ restaurant billing software for Windows computer. Works with the EzyLink Mobi+ phone app over Wi-Fi.">
+<link rel="icon" href="icon.png">
+<style>
+*{box-sizing:border-box}body{margin:0;font:16px/1.45 system-ui,Segoe UI,Roboto,Arial,sans-serif;background:linear-gradient(160deg,#4c1d95,#7c3aed 55%,#a855f7);color:#111;min-height:100vh}
+.w{max-width:560px;margin:0 auto;padding:28px 16px 40px}
+.hd{text-align:center;color:#fff;margin-bottom:18px}.hd img{width:76px;height:76px;border-radius:18px;background:#fff;box-shadow:0 6px 20px rgba(0,0,0,.25)}
+.hd h1{margin:10px 0 2px;font-size:28px}.hd p{margin:0;opacity:.9}
+.card{background:#fff;border-radius:18px;padding:18px;margin:14px 0;box-shadow:0 8px 24px rgba(0,0,0,.18)}
+.ver{display:inline-block;background:#ecfdf5;color:#065f46;font-weight:800;border-radius:999px;padding:3px 12px;font-size:14px}
+.btn{display:flex;align-items:center;gap:14px;text-decoration:none;color:#fff;border-radius:14px;padding:16px 18px;margin:12px 0 4px;font-weight:800;font-size:19px}
+.btn small{display:block;font-weight:500;font-size:13px;opacity:.9}.btn i{font-style:normal;font-size:30px}
+.and{background:#16a34a}.win{background:#2563eb}.me{outline:4px solid #fbbf24}
+h2{font-size:17px;margin:0 0 8px}ol{margin:6px 0 0;padding-left:22px}li{margin:4px 0}
+.ft{text-align:center;color:#fff;opacity:.9;font-size:14px;margin-top:18px}.ft a{color:#fff}
+</style></head><body><div class="w">
+<div class="hd"><img src="icon.png" alt=""><h1>EzyLink Mobi+ for Windows</h1><p>Restaurant billing on your shop computer · works with the Mobi+ phone app</p></div>
+<div class="card" style="text-align:center">
+  <div>Latest version <span class="ver" id="ver">…</span></div>
+  <a class="btn win me" id="win" href="#"><i>🖥️</i><span>Download for Windows<small>Setup file, about 80 MB</small></span></a>
+</div>
+<div class="card"><h2>🖥️ Computer – install</h2><ol>
+  <li>நீல <b>Download for Windows</b> button-ஐ click செய்யவும்.</li>
+  <li>Download ஆன Setup-ஐ open செய்யவும். "Windows protected your PC" வந்தால் → <b>More info → Run anyway</b>.</li>
+  <li><b>Yes</b> → <b>Install</b>.</li>
+  <li>Phone-ல்: Mobi+ → Settings → <b>Computer / Tab</b> → allow joining. Computer-ல் phone address, pair code type செய்து <b>Connect</b>. Menu, bills எல்லாம் வந்துவிடும்.</li>
+</ol></div>
+<div class="card"><h2>📞 உதவி / Help</h2>Install செய்ய உதவி வேண்டுமா? EzyLink-ஐ அழைக்கவும்: <a href="tel:+919840277270"><b>+91-98402 77270</b></a></div>
+<div class="ft"><a href="privacy.html">Privacy policy</a> · Powered by EzyLink</div>
+</div>
+<script>
+fetch('version.json?t=' + Date.now(), { cache: 'no-store' }).then(r => r.json()).then(j => {
+  document.getElementById('ver').textContent = j.ver; document.getElementById('win').href = j.win;
+}).catch(() => { document.getElementById('ver').textContent = 'offline – try again'; });
+</script>
+</body></html>
